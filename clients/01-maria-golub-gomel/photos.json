@@ -1,0 +1,14 @@
+{
+  "demo": true,
+  "client": "Мария Голуб",
+  "city": "Гомель",
+  "photo": {
+    "file": "images/portrait.jpg",
+    "source": "https://pavetra.org/psy/mariia-golub",
+    "credit": "Pavetra",
+    "width": 400,
+    "height": 400,
+    "status": "public-professional-profile"
+  },
+  "note": "Фото взято из публичного профессионального профиля. Демо-версия; перед публикацией необходимо согласование со специалистом."
+}

@@ -1,0 +1,14 @@
+{
+  "demo": true,
+  "client": "Марина-Мария Синцова",
+  "city": "Жлобин",
+  "photo": {
+    "file": "images/portrait.jpg",
+    "source": "https://vk.com/art_zhlobin",
+    "credit": "ВКонтакте",
+    "width": 480,
+    "height": 480,
+    "status": "public-professional-profile"
+  },
+  "note": "Фото взято из публичного профессионального профиля. Демо-версия; перед публикацией необходимо согласование со специалистом."
+}

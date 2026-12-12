@@ -1,0 +1,14 @@
+{
+  "demo": true,
+  "client": "Светлана Лобанова",
+  "city": "Гомель",
+  "photo": {
+    "file": "images/portrait.jpg",
+    "source": "https://uslugi.yandex.ru/profile/SvetlanaLobanova-3235623",
+    "credit": "Яндекс Услуги",
+    "width": 480,
+    "height": 480,
+    "status": "public-professional-profile"
+  },
+  "note": "Фото взято из публичного профессионального профиля. Демо-версия; перед публикацией необходимо согласование со специалистом."
+}

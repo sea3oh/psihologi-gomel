@@ -1,0 +1,14 @@
+{
+  "demo": true,
+  "client": "Елена Силич",
+  "city": "Гомель",
+  "photo": {
+    "file": "images/portrait.jpg",
+    "source": "https://psyh.info/users/silichelena",
+    "credit": "Psyh.info",
+    "width": 700,
+    "height": 1050,
+    "status": "public-professional-profile"
+  },
+  "note": "Фото взято из публичного профессионального профиля. Демо-версия; перед публикацией необходимо согласование со специалистом."
+}

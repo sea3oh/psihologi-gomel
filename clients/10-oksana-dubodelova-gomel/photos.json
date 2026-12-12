@@ -1,0 +1,14 @@
+{
+  "demo": true,
+  "client": "Оксана Дубоделова",
+  "city": "Гомель",
+  "photo": {
+    "file": "images/portrait.jpg",
+    "source": "https://gestalt-podhod.by/partners/dubodelova-oksana-aleksandrovna/",
+    "credit": "Гештальт-подход",
+    "width": 600,
+    "height": 600,
+    "status": "public-professional-profile"
+  },
+  "note": "Фото взято из публичного профессионального профиля. Демо-версия; перед публикацией необходимо согласование со специалистом."
+}

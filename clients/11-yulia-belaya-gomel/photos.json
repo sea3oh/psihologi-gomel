@@ -1,0 +1,14 @@
+{
+  "demo": true,
+  "client": "Юлия Белая",
+  "city": "Гомель",
+  "photo": {
+    "file": "images/portrait.jpg",
+    "source": "https://gestalt-podhod.by/partners/belaja-julija-borisovna/",
+    "credit": "Гештальт-подход",
+    "width": 592,
+    "height": 888,
+    "status": "public-professional-profile"
+  },
+  "note": "Фото взято из публичного профессионального профиля. Демо-версия; перед публикацией необходимо согласование со специалистом."
+}

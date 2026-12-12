@@ -1,0 +1,14 @@
+{
+  "demo": true,
+  "client": "Галина Зозуля",
+  "city": "Гомель",
+  "photo": {
+    "file": "images/portrait.jpg",
+    "source": "https://mentalzon.com/ru/therapist/16568/",
+    "credit": "Mentalzon",
+    "width": 400,
+    "height": 500,
+    "status": "public-professional-profile"
+  },
+  "note": "Фото взято из публичного профессионального профиля. Демо-версия; перед публикацией необходимо согласование со специалистом."
+}

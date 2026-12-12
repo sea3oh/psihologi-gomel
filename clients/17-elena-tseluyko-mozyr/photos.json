@@ -1,0 +1,14 @@
+{
+  "demo": true,
+  "client": "Елена Целуйко",
+  "city": "Мозырь",
+  "photo": {
+    "file": "images/portrait.jpg",
+    "source": "https://psihozona.by/psihologi/elena-czelujko/",
+    "credit": "ПсихоЗона",
+    "width": 600,
+    "height": 700,
+    "status": "public-professional-profile"
+  },
+  "note": "Фото взято из публичного профессионального профиля. Демо-версия; перед публикацией необходимо согласование со специалистом."
+}

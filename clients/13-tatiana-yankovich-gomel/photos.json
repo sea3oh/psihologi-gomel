@@ -1,0 +1,14 @@
+{
+  "demo": true,
+  "client": "Татьяна Янкович",
+  "city": "Гомель",
+  "photo": {
+    "file": "images/portrait.jpg",
+    "source": "https://ravnovesie.by/specialists/yankovich.html",
+    "credit": "Студия «Равновесие»",
+    "width": 754,
+    "height": 923,
+    "status": "public-professional-profile"
+  },
+  "note": "Фото взято из публичного профессионального профиля. Демо-версия; перед публикацией необходимо согласование со специалистом."
+}

@@ -1,0 +1,14 @@
+{
+  "demo": true,
+  "client": "Мария Смирнова",
+  "city": "Гомель",
+  "photo": {
+    "file": "images/portrait.jpg",
+    "source": "https://gestalt-podhod.by/partners/smirnova-marija-sergeevna/",
+    "credit": "Гештальт-подход",
+    "width": 499,
+    "height": 599,
+    "status": "public-professional-profile"
+  },
+  "note": "Фото взято из публичного профессионального профиля. Демо-версия; перед публикацией необходимо согласование со специалистом."
+}
